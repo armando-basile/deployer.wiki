@@ -12,4 +12,8 @@ System was designed to manage deployment process for software upgrades in an env
 ## Targets
 * cross platform - client side component should be available for archs x86, x86-x64, ARM and for OS Linux, MS Windows
 * Trace installations _(package release number, install date, machine ...)_ 
-* 
+* Reduce human contribution for installation steps
+
+## Components
+* Service on Deployer Server to parse and prepare incoming packages for deploying
+* Desktop application to manage user interface and upgrade process on client PC
