@@ -17,3 +17,4 @@ System was designed to manage deployment process for software upgrades in an env
 ## Components
 * Service on Deployer Server to parse and prepare incoming packages for deploying
 * Desktop application to manage user interface and upgrade process on client PC
+* Web application for maintenance, report and audit activities
