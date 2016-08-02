@@ -8,3 +8,8 @@ System was designed to manage deployment process for software upgrades in an env
 * upgrade package should be simple to create 
 * actions upgrades are: copy files, update xml, changes file system permissions. Complex actions aren't allowed
 * rollback feature is enabled only for last upgraded package
+
+## Targets
+* cross platform - client side component should be available for archs x86, x86-x64, ARM and for OS Linux, MS Windows
+* Trace installations _(package release number, install date, machine ...)_ 
+* 
