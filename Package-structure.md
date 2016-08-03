@@ -4,6 +4,7 @@ _This page is a draft. It requires improvements_
 * [zip file](#zip-file-structure) with upgrade files and instructions for upgrade
 * hash with sha512 of zip file
 
+<br />
 
 ## Zip file structure
 * [xml file with package infos and actions list](#xml-actions-list)
@@ -21,6 +22,7 @@ package-files
 -----> file3
 --> ...
 ```
+<br />
 
 ### xml actions list
 **package.xml** file contains some package information and also action list for update.
@@ -42,6 +44,7 @@ Mandatory information are:
     <package-datetime value="2016-08-15 10:10:00" />
 ```
 
+<br />
 
 ### xml distributions list
 **distribution.xml** file contains distribution list for upgrade package. Can be used 
@@ -68,8 +71,7 @@ should be possible also to combine more choices:
     <item item_type="group" item_value="group_name" />
 ```
 
-
-
+<br />
 
 ### upgrade files
 package should contain a folder _"package-files"_ with all required files for upgrade
