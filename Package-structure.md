@@ -44,6 +44,9 @@ package-files
 ```xml
     <package-datetime value="2016-08-15 10:10:00" />
 ```
+
+<br />
+
 #### Action list has this format:
 ```xml
     <actions>
@@ -59,6 +62,8 @@ package-files
         />
     </actions>
 ```
+
+<br />
 
 #### Supported actions
 * file copy from _package-files_ folder into file system on client PC
