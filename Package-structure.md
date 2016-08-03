@@ -97,7 +97,15 @@ package-files
                 permissions="C"
         />
 ```
-
+* add/update xml node attribute
+```xml
+        <action type="xml-update" 
+                path="c:/project/subfolder1/demo.xml"
+                node="/root/master"
+                attribute="timeout"
+                value="6000"
+        />
+```
 
 
 
