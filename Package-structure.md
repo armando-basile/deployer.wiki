@@ -30,17 +30,26 @@ package-files
 ### xml distributions list
 This xml file contains distribution list for upgrade package. Can be used 
 * client PC name
-* group name (that identifies more client PC)
-* all
-
-example:
 ```xml
-...
-    <item item_type="name" item_value="pc_name" />
-    <item item_type="group" item_value="group_name" />
-    <item item_type="all" item_value="" />
-...
+    <item item_type="name" item_value="pc1_name" />
+    <item item_type="name" item_value="pc2_name" />
+```
 
+* group name (that identifies more client PC)
+```xml
+    <item item_type="group" item_value="group_name" />
+```
+
+* all
+```xml
+    <item item_type="all" item_value="" />
+```
+
+should be possible also to combine more choices:
+```xml
+    <item item_type="name" item_value="pc1_name" />
+    <item item_type="name" item_value="pc2_name" />
+    <item item_type="group" item_value="group_name" />
 ```
 
 
