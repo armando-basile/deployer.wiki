@@ -17,7 +17,11 @@ _This page is a draft. It requires improvements_
 
 
 ### xml distributions list
-this xml file contains distribution list for upgrade package
+This xml file contains distribution list for upgrade package. Can be used 
+* client PC name
+* group name (that identifies more client PC)
+* all
+
 
 
 
