@@ -23,12 +23,12 @@ package-files
 ```
 
 ### xml actions list
-
+**package.xml** file contains some update package informations and upgrade action list
 
 
 
 ### xml distributions list
-This xml file contains distribution list for upgrade package. Can be used 
+**distribution.xml** file contains distribution list for upgrade package. Can be used 
 * client PC name
 ```xml
     <item item_type="name" item_value="pc1_name" />
