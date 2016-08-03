@@ -22,6 +22,15 @@ This xml file contains distribution list for upgrade package. Can be used
 * group name (that identifies more client PC)
 * all
 
+example:
+```xml
+...
+    <item item_type="name" item_value="pc_name" />
+    <item item_type="group" item_value="group_name" />
+    <item item_type="all" item_value="" />
+...
+
+```
 
 
 
