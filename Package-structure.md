@@ -26,7 +26,8 @@ package-files
 
 ### xml actions list
 **package.xml** file contains some package information and also action list for update.
-Mandatory information are:
+
+#### Mandatory information
 * package name
 ```xml
     <package-name value="Foo" />
@@ -43,6 +44,26 @@ Mandatory information are:
 ```xml
     <package-datetime value="2016-08-15 10:10:00" />
 ```
+#### Action list has this format:
+```xml
+    <actions>
+        <action type="action_type" 
+                param1=""
+                param2=""
+                ...
+        />
+        <action type="action_type" 
+                param1=""
+                param2=""
+                ...
+        />
+    </actions>
+```
+
+#### Supported actions
+* file copy
+
+
 
 <br />
 
@@ -50,25 +71,25 @@ Mandatory information are:
 **distribution.xml** file contains distribution list for upgrade package. Can be used 
 * client PC name
 ```xml
-    <item item_type="name" item_value="pc1_name" />
-    <item item_type="name" item_value="pc2_name" />
+    <item type="name" value="pc1_name" />
+    <item type="name" value="pc2_name" />
 ```
 
 * group name (that identifies more client PC)
 ```xml
-    <item item_type="group" item_value="group_name" />
+    <item type="group" value="group_name" />
 ```
 
 * all
 ```xml
-    <item item_type="all" item_value="" />
+    <item type="all" value="" />
 ```
 
 should be possible also to combine more choices:
 ```xml
-    <item item_type="name" item_value="pc1_name" />
-    <item item_type="name" item_value="pc2_name" />
-    <item item_type="group" item_value="group_name" />
+    <item type="name" value="pc1_name" />
+    <item type="name" value="pc2_name" />
+    <item type="group" value="group_name" />
 ```
 
 <br />
