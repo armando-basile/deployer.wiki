@@ -80,7 +80,7 @@ package-files
                 dest="/var/project/subfolder1"
         />
 ```
-* change permissions _(on linux owner is optional)_
+* change permissions on linux os _(owner is optional)_
 ```xml
         <action type="set-permissions" 
                 path="/var/project/subfolder1"
