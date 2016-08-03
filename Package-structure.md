@@ -80,6 +80,23 @@ package-files
                 dest="/var/project/subfolder1"
         />
 ```
+* change permissions _(on linux owner is optional)_
+```xml
+        <action type="set-permissions" 
+                path="/var/project/subfolder1"
+                owner="armando:armando"
+                permissions="775"
+        />
+```
+
+* change permissions on ms win os _(R=read, W=write, C=Modify, F=full control)_
+```xml
+        <action type="set-permissions" 
+                path="c:/project/subfolder1"
+                owner="armando"
+                permissions="C"
+        />
+```
 
 
 
