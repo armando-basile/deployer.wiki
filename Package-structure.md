@@ -23,8 +23,24 @@ package-files
 ```
 
 ### xml actions list
-**package.xml** file contains some update package informations and upgrade action list
-
+**package.xml** file contains some package information and also action list for update.
+Mandatory information are:
+* package name
+```xml
+    <package-name value="Foo" />
+```
+* package version
+```xml
+    <package-version value="1.0.0" />
+```
+* author
+```xml
+    <author value="Armando Basile" />
+```
+* package datetime _using format yyyy-MM-dd HH:mm:ss_
+```xml
+    <package-datetime value="2016-08-15 10:10:00" />
+```
 
 
 ### xml distributions list
