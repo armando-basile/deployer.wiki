@@ -6,10 +6,21 @@ _This page is a draft. It requires improvements_
 
 
 ## Zip file structure
-* [xml file with actions list](#xml-actions-list)
+* [xml file with package infos and actions list](#xml-actions-list)
 * [xml file with distribution list](#xml-distributions-list)
 * [folder with upgrade files](#upgrade-files)
 
+example:
+```
+package.xml
+distribution.xml
+package-files
+--> file1
+--> file2
+--> subfolder1
+-----> file3
+--> ...
+```
 
 ### xml actions list
 
@@ -36,3 +47,8 @@ example:
 
 
 ### upgrade files
+package should contain a folder _"package-files"_ with all required files for upgrade
+
+
+
+
