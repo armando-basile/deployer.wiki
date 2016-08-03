@@ -61,7 +61,22 @@ package-files
 ```
 
 #### Supported actions
-* file copy
+* file copy from _package-files_ folder into file system on client PC
+```xml
+        <action type="file-copy" 
+                orig="file1"
+                dest="/var/project/file1"
+        />
+```
+* folder copy (with all files and subfolders) from _package-files_ folder into file system on client PC
+```xml
+        <action type="folder-copy" 
+                orig="subfolder1"
+                dest="/var/project/subfolder1"
+        />
+```
+
+
 
 
 
