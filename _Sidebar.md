@@ -1,9 +1,9 @@
-- [Home](Home)
-- [Deployer Client](deployer-client)
-- [Deployer Engine](deployer-engine)
-- [Deployer Maintenance Webapp](deployer-maintenance-webapp)
-- [Package structure](package-structure) 
-    - [xml actions list](package-structure#xml-actions-list)
-        - [Mandatory information](package-structure#mandatory-information)
-        - [Supported actions](package-structure#supported-actions)
-    - [xml distributions list](package-structure#xml-distributions-list)
+[Home](Home) <br />
+[Deployer Client](deployer-client)<br />
+[Deployer Engine](deployer-engine)<br />
+[Deployer Maintenance Webapp](deployer-maintenance-webapp)<br />
+[Package structure](package-structure) <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - [xml actions list](package-structure#xml-actions-list) <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Mandatory information](package-structure#mandatory-information) <br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [Supported actions](package-structure#supported-actions) <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - [xml distributions list](package-structure#xml-distributions-list) <br />
