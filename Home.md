@@ -16,5 +16,6 @@ System was designed to manage deployment process for software upgrades in an env
 
 ## Components
 * [[Service on Deployer Server|Deployer-Engine]] to parse and prepare incoming packages for deploying
+* [[Dispatcher on Deployer Server|Dispatcher]] to manage interaction with client PC for upgrades
 * [[Desktop application|Deployer-Client]] to manage user interface and upgrade process on client PC
 * [[Web application|Deployer-Maintenance-Webapp]] for maintenance, report and audit activities
