@@ -1,6 +1,7 @@
 [Home](Home) <br />
 [Deployer Client](deployer-client)<br />
 [Deployer Engine](deployer-engine)<br />
+[Dispatcher](dispatcher)<br />
 [Deployer Maintenance Webapp](deployer-maintenance-webapp)<br />
 [Package structure](package-structure) <br />
 &nbsp;&nbsp;&nbsp;&nbsp; - [xml actions list](package-structure#xml-actions-list) <br />
